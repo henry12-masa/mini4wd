@@ -1,0 +1,28 @@
+# 走り継ぐ
+
+> 1982年のフォード・レインジャー4×4から最新のマシンまで、いま走らせたいミニ四駆をシリーズ・シャーシ・年代で横断するキュレーションサイト。
+
+- 公開URL: https://mini4wd.napoblog.com/
+- 運営: [ナポブログ](https://napoblog.com/)
+
+## 主なページ
+
+- [トップ](https://mini4wd.napoblog.com/)
+- [マシン一覧(年代・シリーズ・シャーシ・推し度で絞り込み)](https://mini4wd.napoblog.com/kits)
+- [年表](https://mini4wd.napoblog.com/timeline)
+- [シャーシガイド](https://mini4wd.napoblog.com/chassis)
+- [パーツ名簿(分類別・発売年別)](https://mini4wd.napoblog.com/parts)
+- [全車種名簿(シリーズ別・初出年別)](https://mini4wd.napoblog.com/catalog)
+- [特集](https://mini4wd.napoblog.com/posts)
+- [検索](https://mini4wd.napoblog.com/search)
+- [このサイトについて](https://mini4wd.napoblog.com/pages/about)
+- [プライバシーポリシー](https://mini4wd.napoblog.com/privacy)
+
+## 機械可読データ
+
+- [サイトマップ](https://mini4wd.napoblog.com/sitemap.xml)
+- [RSSフィード](https://mini4wd.napoblog.com/rss.xml)
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
